@@ -1,0 +1,130 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Kevin Mathews — Portfolio</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <!-- NAVBAR -->
+  <nav class="navbar">
+    <div class="nav-left">
+      <a class="logo" href="index.html">Kevin Mathews</a>
+    </div>
+
+    <button id="navToggle" class="nav-toggle" aria-label="Toggle menu">☰</button>
+
+    <ul class="nav-links">
+      <li><a href="index.html">Home</a></li>
+      <li><a href="projects.html">Projects</a></li>
+      <li><a href="#contact">Contact</a></li>
+      <li><a href="resume.pdf" download>📄 Resume</a></li>
+    </ul>
+
+    <button id="darkToggle" class="dark-toggle" aria-label="Toggle dark mode">🌙</button>
+  </nav>
+
+  <!-- HERO -->
+  <header class="hero">
+    <div class="hero-inner">
+      <img src="images/Passport.jpg" alt="Kevin Mathews" class="profile-pic" />
+      <div class="hero-text">
+        <h1>Kevin Mathews</h1>
+        <p class="subtitle">Java Developer · Data Analyst</p>
+       <!-- <p class="lead">I build data-driven applications and machine-learning models. Presented research at ICCN 2025.</p> -->
+        <div class="hero-cta">
+          <a class="btn" href="projects.html">View Projects</a>
+          <a class="btn outline" href="resume.pdf"download>Download Resume</a>
+        </div>
+      </div>
+    </div>
+  </header>
+
+  <!-- ABOUT -->
+  <main>
+    <section class="container about">
+      <h2>About Me</h2>
+      <p>
+        To be an instrumental member of the organization by utilizing technical and interpersonal skills,
+        contributing effectively while continuously learning and growing professionally.
+      </p>
+
+      <div class="cards-grid">
+        <div class="card">
+          <h3>Technical Skills</h3>
+          <ul>
+            <li>Java & J2EE</li>
+            <li>HTML & CSS</li>
+            <li>MySQL</li>
+            <li>Embedded C, IoT</li>
+            <li>Splunk, Machine Learning</li>
+          </ul>
+        </div>
+
+        <div class="card">
+          <h3>Education</h3>
+          <ul>
+            <li>M.Sc. Computer Science — DDGD Vaishnav College (2023–2025)</li>
+            <li>B.Sc. Computer Science — Nazareth College (2020–2023)</li>
+          </ul>
+        </div>
+
+        <div class="card">
+          <h3>Contact</h3>
+          <p><strong>Phone:</strong> +91 9585533225</p>
+          <p><strong>Email:</strong> kevinmathewsj@gmail.com</p>
+          <p><strong>Location:</strong> Avadi, Chennai</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- QUICK PROJECTS PREVIEW -->
+    <section class="container projects-preview">
+  <h2>Projects</h2>
+  <div class="projects-row">
+
+    <article class="mini-project">
+      <h4>TrashTron</h4>
+      <p>IoT-based smart waste management system built for TNSI.</p>
+    </article>
+
+    <article class="mini-project">
+      <h4>Traffic Sign Recognition</h4>
+      <p>CNN-based traffic sign classification model.</p>
+    </article>
+
+    <article class="mini-project">
+      <h4>Earthquake Prediction</h4>
+      <p>CatBoost ML model for seismic activity prediction.</p>
+    </article>
+
+  </div>
+
+  <div class="center">
+    <a class="btn" href="projects.html">See All Projects</a>
+  </div>
+</section>
+
+    <!-- CONTACT (Google Form embed) -->
+    <section id="contact" class="container contact-section">
+      <h2>Contact Me</h2>
+      <p>Use the form below to send a message.</p>
+
+      <!-- Replace the src below with your embedded Google Form URL (see instructions). -->
+      <iframe
+        title="Contact Form"
+        src="https://docs.google.com/forms/d/e/1FAIpQLSep-akP3x5CA25ZXSZAj9a0x9Ug2uYkuHrji0TSctgdfpRk7Q/viewform?embedded=true"
+        width="100%" height="700" frameborder="0" marginheight="0" marginwidth="0">Loading…</iframe>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container">
+      <p>© 2025 Kevin Mathews. All Rights Reserved.</p>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>

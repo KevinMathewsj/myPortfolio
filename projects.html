@@ -1,0 +1,80 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Projects — Kevin Mathews</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <nav class="navbar">
+    <div class="nav-left">
+      <a class="logo" href="index.html">Kevin Mathews</a>
+    </div>
+
+    <button id="navToggle2" class="nav-toggle" aria-label="Toggle menu">☰</button>
+
+    <ul class="nav-links">
+      <li><a href="index.html">Home</a></li>
+      <li><a class="active" href="projects.html">Projects</a></li>
+      <li><a href="index.html#contact">Contact</a></li>
+      <li><a href="resume.pdf" download>📄 Resume</a></li>
+    </ul>
+
+    <button id="darkToggle2" class="dark-toggle" aria-label="Toggle dark mode">🌙</button>
+  </nav>
+
+  <header class="page-header">
+    <div class="container">
+      <h1>Projects</h1>
+      <p class="subtitle">Click a card for details.</p>
+    </div>
+  </header>
+
+  <main class="container">
+    <div class="projects-grid">
+
+  <article class="project-card">
+    <div class="project-body">
+      <h3>TrashTron</h3>
+      <p>IoT-based waste management system with sensor automation and cloud dashboard.</p>
+      <a href="#" class="btn small" data-project="trashtron">Details</a>
+    </div>
+  </article>
+
+  <article class="project-card">
+    <div class="project-body">
+      <h3>Traffic Sign Recognition</h3>
+      <p>Deep learning model using CNN to classify traffic signs with high accuracy.</p>
+      <a href="#" class="btn small" data-project="traffic">Details</a>
+    </div>
+  </article>
+
+  <article class="project-card">
+    <div class="project-body">
+      <h3>Earthquake Prediction</h3>
+      <p>Seismic prediction model using CatBoost, trained on historical earthquake datasets.</p>
+      <a href="#" class="btn small" data-project="earthquake">Details</a>
+    </div>
+  </article>
+
+</div>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container">
+      <p>© 2025 Kevin Mathews. All Rights Reserved.</p>
+    </div>
+  </footer>
+
+  <!-- Simple JS-driven modal container (optional; script handles it) -->
+  <div id="projectModal" class="modal" aria-hidden="true">
+    <div class="modal-content">
+      <button class="modal-close" aria-label="Close">✕</button>
+      <div id="modalInner"></div>
+    </div>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
